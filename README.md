@@ -11,7 +11,7 @@ This project provides an analytics dashboard featuring:
 
 ## Tech Stack
 - **Backend**: Python, FastAPI, Pandas, NumPy, Scikit-Learn
-- **Frontend**: React, Vite, Tailwind CSS (assumed based on standard modern stack), Recharts
+- **Frontend**: React, Vite, Tailwind CSS, Recharts
 
 ## Setup
 
